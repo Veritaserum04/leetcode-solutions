@@ -7,7 +7,7 @@ public:
         auto freq = [&](ll x) {
             return x / a + x / b + x / c - x / ab - x / bc - x / ac + x / abc;
         };
-        int lo = 0;
+        int lo = 1;
         int hi = min(1LL * min({a, b, c}) * n, 2000000000LL);
         while (lo < hi) {
             int mid = lo + (hi - lo) / 2;
